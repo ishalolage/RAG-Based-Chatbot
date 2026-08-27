@@ -1,0 +1,96 @@
+# ==============================
+# LLM APIs
+# ==============================
+
+openai
+mistralai
+
+# ==============================
+# RAG / LLM Framework
+# ==============================
+
+langchain
+langchain-community
+langchain-openai
+langchain-mistralai
+langchain-chroma
+
+# ==============================
+# Vector Database
+# ==============================
+
+chromadb
+
+# ==============================
+# Embeddings
+# ==============================
+
+sentence-transformers
+
+# ==============================
+# Document Processing
+# ==============================
+
+pypdf
+python-docx
+unstructured
+beautifulsoup4
+
+# ==============================
+# Data Processing
+# ==============================
+
+numpy
+pandas
+
+# ==============================
+# Environment Variables / Config
+# ==============================
+
+python-dotenv
+
+# ==============================
+# API / Backend
+# ==============================
+
+fastapi
+uvicorn
+pydantic
+
+# ==============================
+# UI
+# ==============================
+
+streamlit
+
+# ==============================
+# HTTP / Networking
+# ==============================
+
+requests
+httpx
+
+# ==============================
+# Tokenization
+# ==============================
+
+tiktoken
+
+# ==============================
+# Machine Learning Utilities
+# ==============================
+
+scikit-learn
+
+# ==============================
+# Optional: Hugging Face
+# ==============================
+
+transformers
+huggingface-hub
+
+# ==============================
+# Optional: Audio / Whisper
+# ==============================
+
+openai-whisper
